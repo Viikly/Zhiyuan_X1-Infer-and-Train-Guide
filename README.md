@@ -195,7 +195,7 @@ cd build/
 1. 导出`JIT`模型:
    - `python scripts/export_policy_dh.py --task=x1_dh_stand --load_run=<date_time>_<run_name>`。
 2. 导出`ONNX`模型(用于infer):
-   - `python scripts/export_policy_dh.py --task=x1_dh_stand --load_run=<date_time>_<run_name>`。
+   - 在训练仓库的 `humanoid/` 目录运行 `python scripts/export_onnx_dh.py --task=x1_dh_stand --load_run=<训练运行目录名>`（参见[上游 ONNX 导出说明](https://github.com/AgibotTech/agibot_x1_train/blob/main/README.zh_CN.md#生成onnx模型)）。
    - 导出的`ONNX`模型位于`log/exported_policies/<date_time>/`目录下。需要将其复制到`infer`工程配置文件中`policy_file`字段指定的路径。
    - 关于`ONNX`的具体配置可参见[RL控制模块](https://github.com/AgibotTech/agibot_x1_infer/blob/main/doc/rl_control_module/rl_control_module.zh_CN.md)
 
